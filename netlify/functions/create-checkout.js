@@ -42,6 +42,15 @@ exports.handler = async (event) => {
                 recurring: { interval: 'month', interval_count: 1 },
                 success_url: '/grants-db-success.html?success=true&session_id={CHECKOUT_SESSION_ID}',
                 cancel_url: '/grants-db.html?canceled=true'
+            },
+            // Ohio Plex Deal-Flow Workshop — one-time ticket (owner-priced $65, Jan 5 2027 session)
+            'plex-workshop': {
+                amount: 6500,
+                name: 'Ohio Plex Deal-Flow Workshop — Live Session Ticket (Jan 5, 2027)',
+                mode: 'payment',
+                project: 'RE-Data-Refinery',
+                success_url: '/plex-workshop?registered=true&session_id={CHECKOUT_SESSION_ID}',
+                cancel_url: '/plex-workshop?canceled=true'
             }
         };
 
@@ -90,8 +99,8 @@ exports.handler = async (event) => {
                 const buyer = email || (session.customer_email || 'not provided at checkout');
                 const mailBody = JSON.stringify({
                     to: ['ares.hms@icloud.com'],
-                    subject: 'SALE: ' + item.project + ' subscription started',
-                    text: 'A buyer just started: ' + item.name + '\n' +
+                    subject: 'SALE: ' + item.name,
+                    text: 'A buyer just purchased: ' + item.name + '\n' +
                         'Buyer email: ' + buyer + '\n' +
                         'Stripe session: ' + session.id + '\n' +
                         'Deliver sheet access within one business day. Verify payment in the Stripe dashboard.'

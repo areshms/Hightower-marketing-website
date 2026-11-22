@@ -985,32 +985,38 @@
                             </thead>
                             <tbody>
                                 <tr>
-                                    <td class="addr">1234 E Main St</td>
+                                    <td class="addr">1083 Chenoweth St</td>
+                                    <td>Columbus</td>
+                                    <td class="type">Duplex</td>
+                                    <td class="score">96</td>
+                                </tr>
+                                <tr>
+                                    <td class="addr">1025-1027 Columbus St</td>
                                     <td>Columbus</td>
                                     <td class="type">Triplex</td>
-                                    <td class="score">84</td>
-                                </tr>
-                                <tr>
-                                    <td class="addr">5678 Lorain Ave</td>
-                                    <td>Cleveland</td>
-                                    <td class="type">Duplex</td>
-                                    <td class="score">76</td>
-                                </tr>
-                                <tr>
-                                    <td class="addr">910 W 3rd St</td>
-                                    <td>Dayton</td>
-                                    <td class="type">Quad</td>
                                     <td class="score">91</td>
                                 </tr>
                                 <tr>
-                                    <td class="addr">246 Market St</td>
+                                    <td class="addr">7300-7306 Epcot Ln</td>
+                                    <td>Dayton</td>
+                                    <td class="type">8-Unit</td>
+                                    <td class="score">93</td>
+                                </tr>
+                                <tr>
+                                    <td class="addr">341 Wunderlich Ave</td>
                                     <td>Akron</td>
-                                    <td class="type">6-Unit</td>
-                                    <td class="score">68</td>
+                                    <td class="type">Duplex</td>
+                                    <td class="score">94</td>
+                                </tr>
+                                <tr>
+                                    <td class="addr">587 W Lake Ave</td>
+                                    <td>Akron</td>
+                                    <td class="type">Duplex</td>
+                                    <td class="score">89</td>
                                 </tr>
                             </tbody>
                         </table>
-                        <div class="plex-note">Sample anonymized leads from our refinery. Full starter list included with registration.</div>
+                        <div class="plex-note">Actual records from the live county dataset (owner details omitted here — your starter list includes full owner + mailing info for each lead).</div>
                     </div>
                 </div>
             </div>
@@ -1233,48 +1239,33 @@
                 Live on Zoom. 60 minutes. You leave with a scored starter lead list for your target Ohio city.
             </p>
 
-            <!-- DATE TBD placeholder -->
+            <!-- Confirmed session date -->
             <div class="date-placeholder">
-                📅 <strong>Date TBD — pending owner confirmation</strong><br>
-                <span style="font-size:13px;">Workshop date will be announced via email. Register below and you'll be the first to know when the session is scheduled.</span>
+                📅 <strong>Tuesday, January 5, 2027 · 7:00 PM ET · Live on Zoom</strong><br>
+                <span style="font-size:13px;">60-minute session + Q&A. Recording included with your ticket.</span>
             </div>
 
             <div class="pricing-grid">
-                <div class="pricing-card" data-aos="zoom-in">
-                    <h3>Early Bird</h3>
-                    <div class="price">$47<span></span></div>
-                    <p class="terms">Limited early pricing · owner to confirm</p>
+                <div class="pricing-card featured" data-aos="zoom-in" style="max-width:480px;margin-inline:auto;">
+                    <h3>Workshop Ticket</h3>
+                    <div class="price">$65<span></span></div>
+                    <p class="terms">One price · all access · recording included</p>
                     <ul>
-                        <li>60-minute live workshop on Zoom</li>
-                        <li>Scored starter lead list (25-50 properties)</li>
+                        <li>60-minute live workshop on Zoom — Tue Jan 5, 2027, 7:00 PM ET</li>
+                        <li>Scored starter lead list (25-50 properties for your target city)</li>
                         <li>Lead-working playbook (PDF)</li>
                         <li>Plex underwriting framework</li>
                         <li>Live Q&A with the operator</li>
                         <li><strong>Workshop-only discount</strong> on the full RE Data Refinery sheet ($300 → $250/mo for first 3 months)</li>
+                        <li>+ 1 free skip-trace credit via the refinery API</li>
                     </ul>
-                    <a href="mailto:hello@hightower-marketing.com?subject=Plex%20Workshop%20-%20Early%20Bird%20Registration&body=I'd%20like%20to%20register%20for%20the%20Ohio%20Plex%20Deal-Flow%20Workshop%20at%20the%20early%20bird%20price." class="btn-primary" style="width:100%;justify-content:center;text-decoration:none;">Register — $47</a>
-                    <p class="ticket-note">Email registration stub — checkout activation pending owner review.</p>
-                </div>
-
-                <div class="pricing-card featured" data-aos="zoom-in">
-                    <h3>Standard</h3>
-                    <div class="price">$97<span></span></div>
-                    <p class="terms">Regular ticket · owner to confirm final price</p>
-                    <ul>
-                        <li>60-minute live workshop on Zoom</li>
-                        <li>Scored starter lead list (25-50 properties)</li>
-                        <li>Lead-working playbook (PDF)</li>
-                        <li>Plex underwriting framework</li>
-                        <li>Live Q&A with the operator</li>
-                        <li><strong>Workshop-only discount</strong> on the full RE Data Refinery sheet ($300 → $250/mo for first 3 months)</li>
-                        <li>+ 1 free skip-trace credit (up to $0.25 value)</li>
-                    </ul>
-                    <a href="mailto:hello@hightower-marketing.com?subject=Plex%20Workshop%20-%20Standard%20Registration&body=I'd%20like%20to%20register%20for%20the%20Ohio%20Plex%20Deal-Flow%20Workshop%20at%20the%20standard%20price." class="btn-primary" style="width:100%;justify-content:center;text-decoration:none;">Register — $97</a>
-                    <p class="ticket-note">Email registration stub — checkout activation pending owner review.</p>
+                    <input type="email" id="plex-email" placeholder="you@email.com (for your Zoom invite)" style="width:100%;padding:13px 16px;border-radius:10px;border:1px solid rgba(250,250,249,0.15);background:rgba(12,10,9,0.6);color:var(--text-primary);font-size:15px;margin-bottom:14px;" />
+                    <button class="btn-primary" id="plex-register-btn" style="width:100%;justify-content:center;">Register — $65</button>
+                    <p class="ticket-note" id="plex-register-note">Secure Stripe checkout. We never store your card.</p>
                 </div>
             </div>
 
-            <p class="secure-note" style="text-align:center;margin-top:32px;">Payments secured by Stripe (when activated). We never store your card.</p>
+            <p class="secure-note" style="text-align:center;margin-top:32px;">Payments secured by Stripe. We never store your card.</p>
         </div>
     </section>
 
@@ -1287,7 +1278,7 @@
             <div class="faq-list">
                 <div class="faq-item">
                     <h4>When is the workshop?</h4>
-                    <p>Date is pending owner confirmation. Register now and you'll receive the date announcement first — before any public posting. The session will run on Zoom.</p>
+                    <p>Tuesday, January 5, 2027 at 7:00 PM ET, live on Zoom — the first full week after the holidays. Can't make it live? Your ticket includes the recording and the starter lead list.</p>
                 </div>
                 <div class="faq-item">
                     <h4>Is this for beginners or experienced investors?</h4>
@@ -1355,6 +1346,46 @@
                 AOS.init({ duration: 800, easing: 'ease-out-cubic', once: true, offset: 50 });
             }
         });
+        (function() {
+            // Post-checkout success banner
+            const params = new URLSearchParams(window.location.search);
+            if (params.get('registered') === 'true') {
+                const note = document.getElementById('plex-register-note');
+                if (note) {
+                    note.innerHTML = '<strong style="color:#d4af37;">✓ Registration confirmed.</strong> Your Zoom invite and starter-list instructions go to your email before the session.';
+                }
+                const btn = document.getElementById('plex-register-btn');
+                if (btn) { btn.textContent = 'Ticket secured — see you Jan 5'; btn.disabled = true; }
+            }
+            if (params.get('canceled') === 'true') {
+                const note = document.getElementById('plex-register-note');
+                if (note) note.textContent = 'Checkout canceled — no charge was made. Your spot is still open.';
+            }
+            // Checkout wiring
+            const btn = document.getElementById('plex-register-btn');
+            if (!btn) return;
+            btn.addEventListener('click', async function() {
+                const emailEl = document.getElementById('plex-email');
+                const email = emailEl ? emailEl.value.trim() : '';
+                const note = document.getElementById('plex-register-note');
+                btn.disabled = true;
+                btn.textContent = 'Redirecting to checkout…';
+                try {
+                    const res = await fetch('/.netlify/functions/create-checkout', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ product: 'plex-workshop', email: email || undefined })
+                    });
+                    const data = await res.json();
+                    if (data.url) { window.location.href = data.url; return; }
+                    throw new Error(data.error || 'Checkout unavailable');
+                } catch (e) {
+                    btn.disabled = false;
+                    btn.textContent = 'Register — $65';
+                    if (note) note.textContent = 'Checkout hiccup — email hello@hightower-marketing.com and we\'ll hold your spot.';
+                }
+            });
+        })();
     </script>
 </body>
 </html>
