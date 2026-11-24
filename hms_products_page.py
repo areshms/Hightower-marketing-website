@@ -166,7 +166,7 @@ page = f'''<!DOCTYPE html>
             }});
         }});
     </script>
-    <script src="/hms-motion.js" defer></script>
+    <script src="/vendor/hms-motion.js" defer></script>
 </body>
 </html>'''
 

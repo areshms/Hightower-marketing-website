@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow">
+    <title>Columbus New Homeowner Checklist — HMS LLC</title>
+    <style>
+        :root{
+            --bg:#0a0a0f; --bg-subtle:#12121a; --fg:#e8e8f0; --muted:#7a7a8e;
+            --accent:#c4a769; --accent-soft:#c4a76915; --card:#1a1a24;
+            --border:#2a2a3a; --success:#3b82f6;
+        }
+        *{box-sizing:border-box;margin:0;padding:0;}
+        body{font-family:system-ui,system-apple-font,sans-serif;background:var(--bg);color:var(--fg);line-height:1.5;}
+        a{color:var(--accent);text-decoration:underline;text-underline-offset:4px;}
+        a:hover{color:#f5d78a;}
+        .container{max-width:720px;margin:0 auto;padding:1.5rem;}
+        h1,h2,h3{margin:1rem 0 0.5rem;color:var(--fg);}
+        h1{font-size:1.75rem;letter-spacing:-1px;}
+        h2{font-size:1.3rem;color:var(--accent);border-bottom:1px solid var(--border);padding-bottom:0.5rem;}
+        h3{font-size:1.1rem;}
+        p{margin:0.5rem 0;}
+        .muted{color:var(--muted);}
+        .badge{display:inline-block;padding:0.25em 0.5em;background:var(--accent-soft);color:var(--accent);font-size:0.75rem;letter-spacing:0.05em;text-transform:uppercase;margin-top:1rem;}
+        .hero{background:var(--bg-subtle);border-radius:8px;padding:2rem;margin:1.5rem 0;text-align:center;}
+        .checklist{margin:1.5rem 0;}
+        .checklist ol{margin:1rem 0 1rem 1.5rem;}
+        .checklist li{background:var(--card);border:1px solid var(--border);border-radius:6px;padding:1rem;margin-bottom:0.75rem;}
+        .checklist li+h3{margin-top:1rem;}
+        form{max-width:500px;margin:1.5rem auto;padding:1.5rem;background:var(--card);border:1px solid var(--border);border-radius:6px;}
+        form div{margin-bottom:1rem;}
+        form label{display:block;margin-bottom0.3rem;font-size:0.875rem;color:var(--fg);}
+        form input{width:100%;padding:0.6rem 0.8rem;font-size:1rem;border:1px solid var(--border);border-radius:4px;background:var(--bg);color:var(--fg);}
+        form input:focus{outline:none;border-color:var(--accent);}
+        form button{width:100%;padding:0.6rem 1rem;font-size:1rem;background:var(--accent);color:var(--bg);border:none;border-radius:4px;cursor:margin-top:0.5rem;}
+        form button:hover{background:#f5d78a;}
+        footer{margin:2rem 0;padding-top:1.5rem;border-top:1px solid var(--border);color:var(--muted);font-size:0.8rem;}
+        @media(max-width:390px){.container{padding:1rem;}.hero{padding:1.5rem;}.form{padding:1rem;}} 
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>HMS LLC</h1>
+            <p>hightower-marketing.com</p>
+        </header>
+
+        <section class="hero">
+            <h2>Columbus New Homeowner Checklist</h2>
+            <p>County-records data shop, built the checklist from what we verify daily</p>
+            <span class="badge">Practical • Verified • Local</span>
+        </section>
+
+        <main>
+            <section class="checklist" id="checklist">
+                <ol>
+                    <li>
+                        <h3 id="insurance-window">Bind Home Insurance Before Closing</h3>
+                        <p>Lenders require <strong>proof of hazard insurance at closing</strong>, and most policies are effective starting on the closing date. Shop early — you can compare quotes from more than 100 companies authorized to sell homeowners insurance in Ohio (local agent, phone, or online) — so quotes are in hand before closing day, not after.</p>
+                        <p><cite>Ohio Department of Insurance: Homeowners Insurance Guide (insurance.ohio.gov)</cite></p>
+                    </li>
+
+                    <li>
+                        <h3 id="utilities">Utility Setup</h3>
+                        <p>Transfer or establish utility service within 1–2 weeks of closing. Contact <strong>AEP Ohio</strong> for electric, <strong>Columbia Gas of Ohio</strong> for gas, and <strong>City of Columbus Utilities</strong> for water and sewer. Schedule meter readings and update service names to avoid disruptions.</p>
+                        <p><cite>Ohio PUCO: New Homeowner Guide</cite></p>
+                    </li>
+
+                    <li>
+                        <h3 id="homestead">Owner-Occupancy Tax Credit (DTE 105C)</h3>
+                        <p>If you own and live in the home as your <strong>primary residence on January 1</strong>, apply for the owner-occupancy credit with the <strong>Franklin County Auditor</strong> on form DTE 105C by <strong>December 31</strong> of that tax year. It is not automatic and does not transfer from the seller. The credit is 5.70% of qualifying-levy tax for tax year 2026, rising to 15.38% by 2029. (Age 65+ or disabled? The separate Homestead Exemption is its own program.)</p>
+                        <p><cite>Franklin County Auditor: Owner-Occupancy Credit; Ohio Revised Code 323.151–323.152</cite></p>
+                    </li>
+
+                    <li>
+                        <h3 id="recording">Deed Recording Timeline</h3>
+                        <p>After closing, the deed is recorded with the <strong>Franklin County Recorder</strong>. Franklin's turn-around is fast — typically <strong>same business day to 2 business days</strong> — and the Auditor's property site shows the new owner within 1–2 business days of processing. Check recording status online or request a certified copy if you need proof of ownership for lenders or insurers.</p>
+                        <p><cite>Ohio Recorders' Association (Franklin: 1/2 day–2 business days); Franklin Auditor Transfer &amp; Conveyance FAQ</cite></p>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="agent-match" id="agent-match">
+                <h2>Agent Match</h2>
+                <form action="/api/lead">
+                    <div>
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required autocomplete="name">
+                    </div>
+                    <div>
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    <div>
+                        <label for="closing-date">Closing Date</label>
+                        <input type="date" id="closing-date" name="closing-date" placeholder="optional">
+                    </div>
+                    <button type="submit">Get Matched with a Local Agent</button>
+                </form>
+            </section>
+        </main>
+
+        <footer>
+            <p>HMS is not an insurance agency/agent. We connect homeowners with licensed local agents. No warranty expressed or implied.</p>
+            <p>Last updated: 2026-11-24</p>
+        </footer>
+    </div>
+</body>
+</html>

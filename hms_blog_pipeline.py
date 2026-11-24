@@ -330,6 +330,7 @@ def base_head(post):
     if post.get('faq_jsonld'):
         faq_blob = json.dumps(post['faq_jsonld'], indent=2).replace('</', '<\\/')
         faq_script = f'<script type="application/ld+json">\n{faq_blob}\n</script>\n'
+    jsonld_json = json.dumps(post['jsonld'], indent=2).replace('</', '<' + chr(92) + '/')
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -353,7 +354,7 @@ def base_head(post):
 <meta name="twitter:description" content="{post['description']}">
 <meta name="twitter:image" content="{og_image}">
 <script type="application/ld+json">
-{json.dumps(post['jsonld'], indent=2).replace('</', '<\\/')}
+{jsonld_json}
 </script>
 {faq_script}<link rel="stylesheet" href="/css/style.css">
 </head>
