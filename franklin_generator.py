@@ -190,7 +190,8 @@ html_parts = [
     css,
     '''</head>
     <body>
-      <!-- data: real_feed summary 2026-11-24 -->
+      <!-- data: real_feed summary 2026-11-25, 265 records, rail-verified -->
+
       <div class="wrap">
         <h1>Insurance Lead Data</h1>
         <p class="lead">Weekly buyer insights across Franklin County residential transactions.</p>

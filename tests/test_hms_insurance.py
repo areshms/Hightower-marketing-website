@@ -24,12 +24,12 @@ class TestFranklinCounts(unittest.TestCase):
 
     def test_total_records(self):
         content = read_html(FRANKLIN_PATH)
-        # 264 records should appear somewhere in the stats or footer
-        self.assertIn("264", content)
+        # 265 records should appear somewhere in the stats or footer
+        self.assertIn("265", content)
 
     def test_avg_price(self):
         content = read_html(FRANKLIN_PATH)
-        self.assertIn("$319,162", content)
+        self.assertIn("$319,844", content)
 
     def test_median_price(self):
         content = read_html(FRANKLIN_PATH)

@@ -1,6 +1,6 @@
 {
-  "total_records": 264,
-  "last_refresh": "2026-11-24T15:45:00Z",
+  "total_records": 265,
+  "last_refresh": "2026-11-25T14:15:56Z",
   "source": "franklin-county-auditor-conveyance",
   "window": "2026-11-17..2026-11-23",
   "raw_rows": 1188,
@@ -8,11 +8,12 @@
     "no_address": 0,
     "exempt_or_unpriced": 850,
     "not_res": 73,
-    "bad_geo": 1
+    "bad_geo": 0
   },
   "dedup": 0,
+  "provenance_note": "2026-11-25 director re-run of the audited qualify.py on the archived raw CSV; count corrected 264 -> 265 (1 qualifying row recovered: ELLIOTT JOHN B, parcel 27401236200, convey 260018448, $499,900, land_use 550). Live-verified on rail /v1/coverage + /stats after KV push.",
   "stats": {
-    "avg_price": 319162.45,
+    "avg_price": 319844.48,
     "median_price": 254900.0
   }
 }
