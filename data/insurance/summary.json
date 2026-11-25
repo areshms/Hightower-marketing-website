@@ -1,0 +1,18 @@
+{
+  "total_records": 264,
+  "last_refresh": "2026-11-24T15:45:00Z",
+  "source": "franklin-county-auditor-conveyance",
+  "window": "2026-11-17..2026-11-23",
+  "raw_rows": 1188,
+  "dropped": {
+    "no_address": 0,
+    "exempt_or_unpriced": 850,
+    "not_res": 73,
+    "bad_geo": 1
+  },
+  "dedup": 0,
+  "stats": {
+    "avg_price": 319162.45,
+    "median_price": 254900.0
+  }
+}
