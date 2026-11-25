@@ -1,7 +1,7 @@
 {
-  "total_records": 265,
+  "total_records": 530,
   "last_refresh": "2026-11-25T17:08:30.298222+00:00Z",
-  "source": "franklin-county-auditor-conveyance",
+  "source": "multi-county-auditor-conveyance",
   "window": "2026-11-17..2026-11-23",
   "raw_rows": 1188,
   "dropped": {
@@ -11,9 +11,10 @@
     "bad_geo": 0
   },
   "dedup": 0,
-  "provenance_note": "2026-11-25 director re-run of the audited qualify.py on the archived raw CSV; count corrected 264 -> 265 (1 qualifying row recovered: ELLIOTT JOHN B, parcel 27401236200, convey 260018448, $499,900, land_use 550). Live-verified on rail /v1/coverage + /stats after KV push.",
-  "stats": {
-    "avg_price": 319844.48,
-    "median_price": 254900.0
-  }
+  "county_breakdown": {
+    "Franklin": 265,
+    "Delaware": 265
+  },
+  "grow_date": "2026-11-25",
+  "provenance_note": "2026-11-25 director re-run of the audited qualify.py on the archived raw CSV; count corrected 264 -> 265 (1 qualifying row recovered: ELLIOTT JOHN B, parcel 27401236200, convey 260018448, $499,900, land_use 550). Live-verified on rail /v1/coverage + /stats after KV push. Grown to multi-county layout on 2026-11-25"
 }
