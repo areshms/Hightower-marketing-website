@@ -51,3 +51,17 @@ hms blog pipeline — 2026-11-17T07:00:42
 OK: staged deploy live (hmsopenclaw)
 [2026-11-17 07:00:42] direct-deploy exit=0
 indexnow: submitted 4 url(s) OK
+[2026-11-24 07:00:24] blog pipeline start
+[2026-11-24T07:00:24] [run] pipeline start
+hms blog pipeline — 2026-11-24T07:00:24
+[2026-11-24T07:00:24] [links] affiliate config: tag=hightowermark-20, stored eBay items=23
+[2026-11-24T07:00:24] [catalog] start
+[2026-11-24T07:00:25] [catalog] admin api OK: 34 products live
+[2026-11-24T07:00:25] [catalog] done in 1.0s
+[2026-11-24T07:00:25] [catalog] catalog ready: 34 products
+[2026-11-24T07:00:25] [run] done: 0 posts rendered, 0 failed
+[2026-11-24T07:00:25] [run] elapsed 1.0s
+[2026-11-24 07:00:24] exit=0
+OK: staged deploy live (hmsopenclaw)
+[2026-11-24 07:00:24] direct-deploy exit=0
+indexnow: submitted 4 url(s) OK
