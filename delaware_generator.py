@@ -11,9 +11,9 @@ import json, os, re, html
 HMS_SITE_DIR = os.path.expanduser('~/projects/hms-site')
 SNAPSHOT_DIR = os.path.join(HMS_SITE_DIR, 'data', 'insurance')
 
-# Load snapshot data
-summary_path = os.path.join(SNAPSHOT_DIR, 'summary.json')
-preview_path = os.path.join(SNAPSHOT_DIR, 'preview_rows.jsonl')
+# Load snapshot data (Delaware-verified 2026-11-26)
+summary_path = os.path.join(SNAPSHOT_DIR, 'summary_delaware.json')
+preview_path = os.path.join(SNAPSHOT_DIR, 'preview_delaware.jsonl')
 
 with open(summary_path, 'r', encoding='utf-8') as f:
     summary = json.load(f)
@@ -216,7 +216,7 @@ html_parts = [
         </div>
 
         <div class="seat-notice">
-          <p><strong>County-exclusive licensing:</strong> A county with an active seat serves zero rows. Franklin County is exclusively licensed -- see <a href="/products.html" rel="noopener">products page</a> for counties with live data.</p>
+          <p><strong>Both counties live:</strong> Delaware County (51 qualified rows, this page) and Franklin County (265 rows, <a href="/franklin-homebuyer-data.html">Franklin data</a>).</p>
         </div>
 
         <h3>Recent Transactions Preview</h3>
