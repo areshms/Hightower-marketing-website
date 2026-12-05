@@ -76,4 +76,6 @@
 /blog/social-media-management-columbus-ohio /blog/social-media-management-columbus-ohio.html 301!
 /blog/tiktok-ads-management-columbus-ohio /blog/tiktok-ads-management-columbus-ohio.html 301!
 /blog/web-design-columbus-ohio /blog/web-design-columbus-ohio.html 301!
+# siar scheduler (tunnel -> Mac mini siar:8088)
+/siar/* https://siar.hightower-marketing.com/:splat 200
 /index.html / 301!
